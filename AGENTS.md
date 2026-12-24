@@ -1,3 +1,17 @@
+# Start here: M3 and MOP in one page (owner, 2026-12-20)
+<!-- MOP-SIMPLE-CORE-PREAMBLE-2026-12-20-1 -->
+<!-- MOP-ONE-SCOPE-PER-LLM-PASS-2026-12-20-1 -->
+<!-- MOP-STUB-LOG-FILL-2026-12-20-1 -->
+<!-- MOP-LOCAL-CHROME-LLM-2026-12-20-1 -->
+<!-- MOP-EASE-RECORD-2026-12-20-1 -->
+
+1. Pick one file, package, module, project or recipe per pass. Keep its parent contract fixed. Link each request or FAQ to an owner, an expected answer, a counterexample and an acceptance test.
+2. Record source, dependency and configuration hashes. Reuse earlier results only when their inputs match. Preserve local instructions, licenses, history and release gates.
+3. Use CPU tools and existing recipes first. Use an authorized local model only for unresolved questions. Model answers require independent verification.
+4. For missing behavior, scaffold in a fixture. Record WHAT, HOW, WHY, IN, OUT, EFFECTS, COST and EXAMPLES. Capture bounded, redacted entry, return and failure events. Preserve caller and callee contracts.
+5. Check diff, lint, compile, tests and runtime independently. Mark each gate PASS, FAIL or NOT_RUN. Keep every failure and reopen dependent tests and documentation. Widen only after required child gates pass.
+6. Turn recurring repairs into tested recipes. Run them twice to check stability. Prepare candidates in parallel and use a single writer. Record what made the process easier and preserve that evidence.
+
 # Saleor
 
 ## Deployment model (read this first)
@@ -704,3 +718,13 @@ LDD is mandatory for new development, repair, atomization and patternization, in
 
 This invariant governs implementation and documentation; it does not supersede stricter safety, privacy, licensing, repository-specific constraints or required approval gates.
 <!-- END SYNEXIA-LDD-INVARIANT-1 -->
+
+## M3-MOP-BUGFIX-1
+
+Apply this rule to every bug in this project and its subprojects. Keep stricter local rules in force.
+
+1. Give the prompt, TODO or FAQ a stable ID. Pin the source, expected contract and smallest failing example. Reproduce the failure before editing code.
+2. Use M3 and typed MOP packets to trace the affected files, imports, callers, callees and effects. Use compiler or AST evidence for meaning. Run CPU tools first, including Luhn, Sumy and CPULLM where available. Treat summaries as leads and send only unresolved, redacted questions to a model.
+3. Use log-driven scaffolding to track entry, exit and failure down to the affected atom. Preserve working behavior, public contracts, diagnostics and tests. Keep stubs isolated. Repair repeated defects through a tested recipe and check that a second pass changes nothing.
+4. Replay the failing example and affected dependents. Verify each level back up through the project. Record diff, lint, compile, test and runtime results separately. Keep failed, skipped and unrun gates visible. Reopen dependent documentation and tests when a contract changes.
+5. Record source, tool and configuration identities, outcomes and remaining work. Refine the recipe using retained counterexamples. Deposit permitted changes, tests and evidence in GitHub and the authorized Google Drive location. Keep private evidence out of public repositories.
