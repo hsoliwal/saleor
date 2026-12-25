@@ -72,3 +72,10 @@ class Migration(migrations.Migration):
         ),
     ]
 ```
+
+<!-- SYNEXIA-LDD-INHERIT-1 -->
+## Log-Driven Scaffolding Development (LDD)
+
+Apply the [repository LDD rule](../../AGENTS.md) to code, tests and documentation in this scope. Start with a chat request or TODO. Trace contracts, imports, callers and callees down to each atom. Log redacted observations on entry, return and failure. Use MOP, M3 and CPULLM on CPU to review gaps. Keep unfinished stubs isolated and preserve working behavior. Verify affected callers and each parent on the way up. A log or summary alone cannot pass a gate. Keep stricter local rules in force.
+
+Read the complete repository LDD rule before work in this scope, including consolidation-first debugging, independent RED/GREEN and diagnostic probe removal. Local GraphQL contracts and stricter gates remain binding.
