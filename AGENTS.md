@@ -704,3 +704,19 @@ LDD is mandatory for new development, repair, atomization and patternization, in
 
 This invariant governs implementation and documentation; it does not supersede stricter safety, privacy, licensing, repository-specific constraints or required approval gates.
 <!-- END SYNEXIA-LDD-INVARIANT-1 -->
+
+## Log-first defect repair (SYNEXIA-LDD-1 / SYNEXIA-MOP-STUB-LOG-FILL-1, v7)
+
+Consolidate before invention: inspect the existing owner, validated recipes, donor
+licenses and prior evidence. For bugs as well as features, documentation, enhancements
+and proposals, pin the public contract and scoped source. Recipe-scaffold missing
+call-logging stubs or test-only debug probes: WHAT, HOW, WHY, IN, OUT, EFFECTS,
+COST and EXAMPLES. Reproduce red, drill down to the first divergence, then fill/fix
+one owning method or file through its existing recipe. Remove temporary probes before
+product admission unless independently justified; retain raw red/green logs,
+source hashes, caller/callee evidence and deterministic summaries. Unresolved
+stubs HOLD; gates that did not execute remain NOT_RUN. Use CPU diagnostics, MOP/M3
+and deterministic summaries before bounded semantic inference; invoke CPULLM only
+if an actual local model runtime is available. Widen only after independent child
+gates pass. This applies to each nested project/module, preserves all stricter
+repository-local rules and licenses, and does not establish runtime qualification.
